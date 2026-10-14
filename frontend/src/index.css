@@ -52,6 +52,9 @@
 
 body {
   margin: 0;
+ font-family: 'PT Sans', sans-serif;
+  font-weight: 700; 
+  font-style: normal;
 }
 
 #root {
@@ -74,7 +77,10 @@ h2 {
 }
 
 h1 {
-  font-size: 56px;
+font-family: 'PT Sans';
+    font-weight: 700;
+    font-style: normal;
+  font-size: 36px;
   letter-spacing: -1.68px;
   margin: 32px 0;
   @media (max-width: 1024px) {
@@ -109,3 +115,29 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('./assets/PT_Sans/PTSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('./assets/PT_Sans/PTSans-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+  
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('./assets/PT_Sans/PTSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  
+}
+
+
