@@ -6,7 +6,7 @@ const connection = await mysql.createConnection({
   host: 'localhost',
   user: 'root',
   password: 'root',
-  database: 'conf_schema'
+  database: 'conf_schema' 
 }) 
 
 try {

@@ -8,7 +8,7 @@ const statuses = [
     { id: 3, name: 'Завершено' }
 ]
  function Admin() {
-    const [requests, setRequests] = useState([])
+    const [requests, setRequests] = useState([]) 
    
     const nav = useNavigate()
 

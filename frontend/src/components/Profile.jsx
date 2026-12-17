@@ -32,7 +32,7 @@ function Profile() {
     }
 
     return (
-        <Card style={{ maxWidth: 800, margin: '40px auto' }}>
+        <Card style={{ maxWidth: 800, margin: '40px auto' }}> 
             <Card.Body>
                 <Card.Title className="mb-3">Профиль</Card.Title>
 

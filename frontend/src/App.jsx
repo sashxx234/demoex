@@ -13,7 +13,7 @@ import logo from '../src/assets/media/etazhi-logotip-vektor-48.jpg'
 import Main from './components/Main'
 
 
-
+ 
 function App() {
 
 

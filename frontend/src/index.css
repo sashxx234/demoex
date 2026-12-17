@@ -74,10 +74,10 @@ h2 {
   font-family: var(--heading);
   font-weight: 500;
   color: var(--text-h);
-}
+} 
 
 h1 {
-font-family: 'PT Sans';
+font-family: 'PT Sans'; 
     font-weight: 700;
     font-style: normal;
   font-size: 36px;

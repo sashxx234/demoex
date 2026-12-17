@@ -4,7 +4,7 @@ import { Card, Form, Button } from "react-bootstrap"
 function FormReq() {
     const [roomId, setRoomId] = useState('')
     const [startDate, setStartData] = useState('')
-    const [paymentId, setPaymentId] = useState('')
+    const [paymentId, setPaymentId] = useState('') 
     const nav = useNavigate()
 
     const handleSubmit = async (e) => {

@@ -2,7 +2,7 @@ import { Card, Form, Button } from "react-bootstrap"
 import image from '../assets/media/1679169355_design-pibig-info-p-sovr.jpg'
 import { useNavigate } from "react-router"
 function Main(){
-    const user = JSON.parse(localStorage.getItem('user'))
+    const user = JSON.parse(localStorage.getItem('user')) 
      const nav = useNavigate()
     return(
         <Card >

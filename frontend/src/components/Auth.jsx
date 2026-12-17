@@ -40,7 +40,7 @@ import { Card, Form, Button } from "react-bootstrap"
         <Card style={{ maxWidth: 420, margin: '40px auto' }}>
             <Card.Body >
                 <Card.Title >Вход</Card.Title>
-                <Form onSubmit={handleSubmit}>
+                <Form onSubmit={handleSubmit}> 
                     <Form.Group >
                         <Form.Control placeholder="Логин"  data-testid="login-login"  value={login}  onChange={e => setLogin(e.target.value)} required   />
                     </Form.Group>

@@ -49,7 +49,7 @@ import { Card, Form, Button } from "react-bootstrap"
                     </Form.Group>
 
                     <Form.Group>
-                        <Form.Control  data-testid="reg-fullname" placeholder="ФИО"  value={fio}  onChange={e => setFio(e.target.value)}  required pattern="[А-Яа-яЁё\s]+"title=" только кириллица и пробелы" />
+                        <Form.Control  data-testid="reg-fullname" placeholder="ФИО"  value={fio}  onChange={e => setFio(e.target.value)}   required pattern="[А-Яа-яЁё\s]+"title=" только кириллица и пробелы" />
                     </Form.Group>
 
                     <Form.Group>
