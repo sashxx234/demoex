@@ -14,6 +14,7 @@ function Main(){
 конференций.
     </Card.Text>
     <img src={image} width={300} alt="" />
+    <br />
     {user ?(
         <Button style={{backgroundColor: '#007bff'}} onClick={()=>{nav('/profile')}}>Профиль</Button>
 

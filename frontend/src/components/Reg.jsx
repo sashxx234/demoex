@@ -56,7 +56,7 @@ import { Card, Form, Button } from "react-bootstrap"
                         <Form.Control type="password" data-testid="reg-password" placeholder="Пароль"    value={pass} onChange={e => setPass(e.target.value)}required minLength={8}title="Пароль: минимум 8 символов" />
                     </Form.Group>
 
-                    <Button type="submit" data-testid="reg-submit">Создать пользователя</Button>
+                    <Button  type="submit" data-testid="reg-submit">Создать пользователя</Button>
                     <div className="text-center">
                         <a href="/auth">Уже зарегистрированы? Войти</a>
                     </div>
